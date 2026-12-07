@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saatvik Kesarwani · ECE @ UT Austin</title>
+<meta name="description" content="Saatvik Kesarwani: Electrical & Computer Engineering at UT Austin, Robotics Honors. Robot arms, drone swarms, LiDAR, embedded systems and published medical ML.">
+<meta property="og:title" content="Saatvik Kesarwani">
+<meta property="og:description" content="Electrical & Computer Engineering @ UT Austin · Robotics Honors.">
+<meta property="og:image" content="assets/photos/headshot.jpg">
+<meta name="theme-color" content="#03050c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2303050c'/%3E%3Cpath fill='%2389e6ff' d='M50 8c4 4 5 12 5 20v14l34 20v7L55 58v18l10 8v5l-15-4-15 4v-5l10-8V58L11 69v-7l34-20V28c0-8 1-16 5-20z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261207">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#plane"/></svg>
+    <span>Saatvik Kesarwani</span>
+  </a>
+  <nav aria-label="Primary">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#clubs">Clubs</a>
+    <a href="#map">Travel</a>
+    <a href="#about">About</a>
+    <a class="nav-cta" href="mailto:saatvikkesarwani@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<!-- shared plane symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="hull" x1="0" x2="1">
+      <stop offset="0" stop-color="#9fb3cc"/><stop offset=".45" stop-color="#ffffff"/><stop offset=".55" stop-color="#eef4ff"/><stop offset="1" stop-color="#8ea3bd"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f0fb"/><stop offset="1" stop-color="#7f92ab"/>
+    </linearGradient>
+    <symbol id="plane" viewBox="0 0 100 100">
+      <path fill="url(#wing)" d="M45 37 L5 59 L5 65 L45 54 Z M55 37 L95 59 L95 65 L55 54 Z"/>
+      <path fill="url(#wing)" d="M46.5 80 L33 89 L33 93 L48 89 Z M53.5 80 L67 89 L67 93 L52 89 Z"/>
+      <rect x="23" y="50" width="6" height="11" rx="2.5" fill="#5d6f88"/>
+      <rect x="71" y="50" width="6" height="11" rx="2.5" fill="#5d6f88"/>
+      <path fill="url(#hull)" d="M50 3 C54.5 7 55.5 15 55.5 25 L55.5 72 C55.5 82 53 90 50 97 C47 90 44.5 82 44.5 72 L44.5 25 C44.5 15 45.5 7 50 3 Z"/>
+      <path fill="#1b2a44" d="M47.2 13 C48 10 52 10 52.8 13 L52.6 16 L47.4 16 Z"/>
+      <circle cx="5.5" cy="62" r="1.6" fill="#ff4d5e"/><circle cx="94.5" cy="62" r="1.6" fill="#48ff9b"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-top">
+    <p class="kicker"><span class="dot"></span>Based in Austin, Texas</p>
+    <h1 class="name"><span>Saatvik</span> <span>Kesarwani</span></h1>
+    <p class="sub">Electrical &amp; Computer Engineering at The University of Texas at Austin · Robotics Honors Program</p>
+    <div class="hero-ctas">
+    <a class="btn" href="#projects">View my work <i>↓</i></a>
+    <button class="btn ghost" id="openGlobe" type="button">Where I've traveled <i>◍</i></button>
+  </div>
+
+  </div>
+
+  <div class="hero-plane" aria-hidden="true">
+    <div class="contrail"></div>
+    <svg class="plane-svg" viewBox="0 0 100 100"><use href="#plane"/></svg>
+  </div>
+
+
+  <button class="earth-hit" id="earthHit" type="button" aria-label="Open the travel globe"><span>Click the Earth to see where I've traveled</span></button>
+  <canvas id="earth" aria-hidden="true"></canvas>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="projects-sec" id="projects">
+  <div class="wrap">
+    <p class="kicker">Projects</p>
+    <h2 class="h2">Things I've built.</h2>
+    <p class="lede">Hardware, software and research projects. Each one links to its code, paper or demo.</p>
+
+    <div class="proj-grid">
+
+      <article class="proj">
+        <div class="viz"><canvas data-viz="omn" aria-hidden="true"></canvas></div>
+        <div class="proj-body">
+          <div class="pass-top"><span class="code">OMN</span><span class="meta">HackTX · Meta HQ final</span></div>
+          <h3>OmniGlasses</h3>
+          <p>Smart glasses that protect, monitor eye health and connect people. Three ESP32 cameras stream over UDP and FPGA collision alerts warn you about people approaching from behind, while an on-phone model flags digital eye strain. Invited to the Meta Hackathon final at Meta HQ.</p>
+          <dl class="proj-stats"><div><dt>Rear detection</dt><dd><span class="approx">~</span>95%</dd></div><div><dt>Blink/squint</dt><dd>98%</dd></div><div><dt>Screen detection</dt><dd>99%</dd></div></dl>
+          <ul class="chips"><li>Python</li><li>Flutter</li><li>FastAPI</li><li>YOLO</li><li>ESP32</li><li>FPGA</li></ul>
+          <p class="links"><a href="https://github.com/aman-singh14/Byte-me" target="_blank" rel="noopener">GitHub ↗</a><a href="https://devpost.com/software/omniglasses-bi8as1" target="_blank" rel="noopener">Devpost ↗</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="viz"><canvas data-viz="atb" aria-hidden="true"></canvas></div>
+        <div class="proj-body">
+          <div class="pass-top"><span class="code">ATB</span><span class="meta">Personal project · sole author</span></div>
+          <h3>AcousticTB</h3>
+          <p>Screens tuberculosis from noisy cough audio, beating WHO targets. A CNN, XGBoost and logistic-calibration stack runs on log-Mel spectrograms inside an Arduino screener I built in a 3D-printed case. Top 3 at two hackathons (1,000+ teams); published on IEEE TechRxiv.</p>
+          <dl class="proj-stats"><div><dt>AUC-ROC</dt><dd>0.85</dd></div><div><dt>Specificity</dt><dd>80.4%</dd></div><div><dt>Sensitivity</dt><dd>72.9%</dd></div></dl>
+          <ul class="chips"><li>Python</li><li>TensorFlow</li><li>XGBoost</li><li>Arduino C++</li><li>3D printing</li></ul>
+          <p class="links"><a href="https://github.com/Saatvik538/AcousticTB" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175742700.07240558/v1" target="_blank" rel="noopener">Paper ↗</a><a href="https://devpost.com/software/acoustictb" target="_blank" rel="noopener">Devpost ↗</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="viz"><canvas data-viz="arm" aria-hidden="true"></canvas></div>
+        <div class="proj-body">
+          <div class="pass-top"><span class="code">ARM</span><span class="meta">Research project</span></div>
+          <h3>Language-Controlled Robot Arm</h3>
+          <p>Control a real Rotrics DexArm in plain English. Gemini turns commands into grab, lift and drop steps, and every plan is checked in a Three.js digital twin before the real arm moves.</p>
+          <dl class="proj-stats"><div><dt>Pick &amp; place</dt><dd>88%</dd></div><div><dt>Trials</dt><dd>50</dd></div><div><dt>Unsafe paths blocked</dt><dd>100%</dd></div></dl>
+          <ul class="chips"><li>Python</li><li>Gemini API</li><li>Flask</li><li>OpenCV</li><li>Three.js</li></ul>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="viz"><canvas data-viz="vig" aria-hidden="true"></canvas></div>
+        <div class="proj-body">
+          <div class="pass-top"><span class="code">VIG</span><span class="meta">Hack the Waveform</span></div>
+          <h3>Vigil</h3>
+          <p>A web and iPhone app that turns wearable heart-rate, step and sleep data into fatigue alerts for people and teams. Validated on 8 participants' wearable data.</p>
+          <dl class="proj-stats"><div><dt>Participants</dt><dd>8</dd></div><div><dt>Nights matched</dt><dd>39/45</dd></div><div><dt>Platforms</dt><dd>Web + iOS</dd></div></dl>
+          <ul class="chips"><li>Swift</li><li>Python</li><li>Sensor Bio API</li></ul>
+          <p class="links"><a href="https://fatigue-map-gamma.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a></p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="sub-h">More projects</h3>
+    <div class="more-grid">
+      <a class="more" href="https://github.com/Saatvik538/gaitway" target="_blank" rel="noopener"><b>GaitWay</b><span>iPhone LiDAR gait analysis · 1st at ATConnect</span><i>GitHub ↗</i></a>
+      <a class="more" href="https://github.com/AyanBhardwaj1/Walk-Free" target="_blank" rel="noopener"><b>Walk-Free</b><span>Heat-aware walking routes through shade</span><i>GitHub ↗</i></a>
+      <a class="more" href="https://www.skadvising.org/" target="_blank" rel="noopener"><b>skadvising.org</b><span>Tutoring business site · 100+ inquiries</span><i>Visit ↗</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="flight" id="experience">
+  <div class="wrap">
+    <p class="kicker">Experience</p>
+    <h2 class="h2">Where I've worked.</h2>
+    <p class="lede">In chronological order. Scroll and the plane flies the route from my first role to now.</p>
+  </div>
+
+  <div class="route" id="route">
+    <svg class="route-svg" id="routeSvg" aria-hidden="true">
+      <defs>
+        <linearGradient id="flown" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#89e6ff"/><stop offset="1" stop-color="#ffb35c"/>
+        </linearGradient>
+      </defs>
+      <path id="routeBase" class="route-base"/>
+      <path id="routeFlown" class="route-flown"/>
+    </svg>
+    <div class="route-plane" id="routePlane" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#plane"/></svg></div>
+
+    <article class="stop exp" id="s-wml">
+      <div class="pass">
+        <div class="pass-main">
+          <div class="pass-top"><span class="code">WML</span><span class="meta">May – Sep 2024 · Remote</span></div>
+          <h3>College of William &amp; Mary, Data Lab</h3>
+          <p class="role">Research Intern · Prof. Pradeep Kumar</p>
+          <ul class="bul">
+            <li>Sped up sparse matrix kernels (SpMM) ~4× by prompt-engineering an LLM to generate parallel CUDA kernels.</li>
+            <li>Boosted researchers' code efficiency by over 70% with parallel CUDA kernels from an LLM agent used by 15 researchers.</li>
+          </ul>
+        </div>
+        <div class="pass-stub">
+          <div><span>SpMM speedup</span><b><span class="approx">~</span>4×</b></div>
+          <div><span>Efficiency</span><b>70%+</b></div>
+          <div><span>Researchers</span><b>15</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="stop exp" id="s-dhm">
+      <div class="pass">
+        <div class="pass-main">
+          <div class="pass-top"><span class="code">DHM</span><span class="meta">May 2025 – Aug 2026 · Remote</span></div>
+          <h3><a href="https://edit-ai-program.github.io/edit-ai-internship/people/HS_Saatvik_Kesarwani-2026/" target="_blank" rel="noopener">Dartmouth Hitchcock Medical Center</a></h3>
+          <p class="role">AI/ML Research Intern → Research Mentor · EDIT AI Program</p>
+          <ul class="bul">
+            <li>Predicted survival for 397 colorectal cancer patients by fusing slide images, RNA-seq, methylation and spatial data.</li>
+            <li>Hit a 0.717 C-index with a gated-attention fusion MLP head built from scratch and trained with a TextGrad LLM loss.</li>
+            <li>Promoted to mentor 10 of 90 interns across 13 ML projects; presented at EDIT; 30-page paper selected for publication.</li>
+          </ul>
+          <p class="links"><a href="https://jlevy44.github.io/EDIT_AI_Virtual_Conference_25/presenter_articles/colon.html" target="_blank" rel="noopener">Paper ↗</a></p>
+        </div>
+        <div class="pass-stub">
+          <div><span>Patients</span><b>397</b></div>
+          <div><span>C-index</span><b>0.717</b></div>
+          <div><span>Mentored</span><b>10</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="stop exp" id="s-obs">
+      <div class="pass">
+        <div class="pass-main">
+          <div class="pass-top"><span class="code">OBS</span><span class="meta">Jul – Aug 2025 · Hybrid</span></div>
+          <h3>Obscurity Labs</h3>
+          <p class="role">Software Engineering Intern</p>
+          <ul class="bul">
+            <li>Reduced bandwidth and backend storage by 80% with a Go log-deduplication agent; added 5+ real-time threat alerts.</li>
+            <li>Shipped 5+ UI features in 5 weeks by building the TypeScript front end of an endpoint detection and response platform.</li>
+            <li>Kept security event timelines accurate across regions with multi-time-zone support; demoed releases to the C-suite.</li>
+          </ul>
+        </div>
+        <div class="pass-stub">
+          <div><span>Storage cut</span><b>80%</b></div>
+          <div><span>Features</span><b>5+</b></div>
+          <div><span>Weeks</span><b>5</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="stop exp" id="s-nst">
+      <div class="pass">
+        <div class="pass-main">
+          <div class="pass-top"><span class="code">NST</span><span class="meta">Sep 2026 – Present · Austin, TX</span></div>
+          <h3><a href="https://nesteye.ai/" target="_blank" rel="noopener">Nesteye</a></h3>
+          <p class="role">Lead Embedded Software Engineering Intern · $10M-valued AgTech startup</p>
+          <ul class="bul">
+            <li>Captured 500+ 3D poultry scans at &gt;90% accuracy by building an offline-first iOS LiDAR app with ARKit motion gating.</li>
+            <li>Deployed the app to farmers worldwide (Tyson, 11,000+ farms), improving it live; won 1st at the UT Momentum Pitch.</li>
+            <li>Improved piling accuracy by 85% with a segmentation model (500+ images) and an autonomous alert that disperses birds.</li>
+          </ul>
+        </div>
+        <div class="pass-stub">
+          <div><span>3D scans</span><b>500+</b></div>
+          <div><span>Farms</span><b>11,000+</b></div>
+          <div><span>Dates</span><b class="live">Present</b></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="arrival" id="arrival">
+      <span class="kicker">Currently</span>
+      <b>Austin, Texas</b>
+      <p>Studying Electrical &amp; Computer Engineering at UT Austin and leading embedded software at Nesteye.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLUBS ================= -->
+<section class="clubs-sec" id="clubs">
+  <div class="wrap">
+    <p class="kicker">Clubs &amp; Activities</p>
+    <h2 class="h2">Where I spend the rest of my time.</h2>
+    <div class="club-grid">
+      <article class="club feature">
+        <div class="club-top"><h3>Texas Aerial Robotics</h3><span class="meta">Sep 2026 – Present</span></div>
+        <p class="role">Hardware &amp; Software Team Member · IARC Mission 10 drone swarm</p>
+        <ul class="bul">
+          <li>Built a ROS-compatible Unity (C#) minefield simulator for zero-risk testing of a 4-drone swarm.</li>
+          <li>Built a shared mine map by fusing AprilTag detections and pymavlink pose data in SQLite with a 1 ft clearance buffer.</li>
+          <li>Building voice control (start, pause, land) relayed over TCP to each drone, and bringing the first physical drone online.</li>
+        </ul>
+      </article>
+      <article class="club"><h3>Autonomous Robots</h3><p>Research stream at UT Austin</p></article>
+      <article class="club"><h3>ML &amp; Data Science Club</h3><p>UT Austin</p></article>
+      <article class="club"><h3>IEEE UT</h3><p>UT Austin student branch</p></article>
+      <article class="club"><h3>Texas Accelerate</h3><p>UT Austin</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GLOBE ================= -->
+<section class="globe-sec" id="map">
+  <div class="wrap globe-grid">
+    <div class="globe-copy">
+      <p class="kicker">Travel</p>
+      <h2 class="h2">Where I've explored.</h2>
+      <p class="lede">Drag the globe. Every glowing arc leaves from Austin, where I'm based now for school.</p>
+      <div class="stats">
+        <div><b id="statCountries">14</b><span>countries</span></div>
+        <div><b id="statStates">21</b><span>U.S. states</span></div>
+        <div><b>5</b><span>territories &amp; islands</span></div>
+      </div>
+      <div class="legend">
+        <span><i class="lg-home"></i>Home base · Austin</span>
+        <span><i class="lg-been"></i>Been there</span>
+        <span><i class="lg-next"></i>Next on the list</span>
+      </div>
+      <div class="stamps" id="stamps"></div>
+    </div>
+    <div class="globe-box">
+      <canvas id="globe" aria-label="Interactive globe of places Saatvik has traveled" role="img"></canvas>
+      <div class="globe-tip" id="globeTip" hidden></div>
+      <div class="globe-hint">Drag to spin · Tap a pin</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="kicker">About</p>
+    <div class="about-card">
+      <div class="about-head">
+        <img class="avatar" src="assets/photos/headshot.jpg" alt="Saatvik Kesarwani" width="112" height="112" loading="lazy">
+        <div>
+          <h3 class="about-name">Saatvik Kesarwani</h3>
+          <p class="about-line">Electrical &amp; Computer Engineering · UT Austin · Robotics Honors</p>
+          <p class="about-bio">I study ECE and robotics at UT Austin, where I build hardware and software with real-world impact.</p>
+        </div>
+      </div>
+      <div class="about-resume">
+        <p>For my full experience, honors and skills, take a look at my résumé.</p>
+        <a class="btn ghost" href="https://drive.google.com/file/d/1bzgz8umFCR6NqdLHT-nxRlA2y1YXwqdr/view?usp=sharing" target="_blank" rel="noopener">View my résumé <i>↗</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker"><span class="dot"></span>Contact</p>
+    <h2 class="big">Let's work together.</h2>
+    <a class="mail" href="mailto:saatvikkesarwani@gmail.com">saatvikkesarwani@gmail.com</a>
+    <ul class="socials">
+      <li><a href="https://github.com/Saatvik538" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/saatvikk/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://devpost.com/Saatvik538" target="_blank" rel="noopener">Devpost</a></li>
+      <li><a href="https://drive.google.com/file/d/1bzgz8umFCR6NqdLHT-nxRlA2y1YXwqdr/view?usp=sharing" target="_blank" rel="noopener">Résumé</a></li>
+    </ul>
+    <footer><span>© 2026 Saatvik Kesarwani</span><span>Austin, Texas</span></footer>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/vendor/d3-array.min.js" defer></script>
+<script src="assets/vendor/d3-geo.min.js" defer></script>
+<script src="assets/vendor/topojson-client.min.js" defer></script>
+<script src="viz.js?v=20261207" defer></script>
+<script src="app.js?v=20261207" defer></script>
+</body>
+</html>
