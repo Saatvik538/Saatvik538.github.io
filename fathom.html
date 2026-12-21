@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fathom · Saatvik Kesarwani</title>
+<meta name="claude:search" content="Fathom, a trivia game on Saatvik Kesarwani's website. Seven open-ended prompts; rarer answers score more across six tiers, shown as a 3D dive with a small submersible. Black page, beige text, teal accents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d0d0d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%233cc0b2%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-game="fathom">
+<div class="wrap">
+<header class="top">
+  <h1><a class="home" href="index.html">Saatvik Kesarwani</a></h1>
+  <nav aria-label="Site">
+    <a class="page" href="index.html">Home</a>
+    <a class="page here" href="games.html">Games</a>
+    <a class="page" href="running.html">Running</a>
+  </nav>
+</header>
+
+<main>
+  <nav class="gamebar" aria-label="Games">
+    <a class="all" href="games.html">All games</a>
+    <a href="fathom.html" class="on" aria-current="page">Fathom</a>
+    <a href="spikeball.html">Spikeball</a>
+    <a href="cube.html">Cube</a>
+    <a href="chess.html">Chess</a>
+    <a href="island.html">Island</a>
+    <a href="pickleball.html">Pickleball</a>
+  </nav>
+  <section class="game" id="g-fathom">
+    <div class="fathom">
+      <div class="f-left">
+        <div id="f-3d" class="stage"></div>
+        <ol class="gauge sr" id="gauge" aria-label="Answer tiers, from most common to rarest"></ol>
+      </div>
+      <div class="dive">
+        <div id="f-intro">
+          <h2 class="g-title">Fathom</h2>
+          <p class="lede">Seven prompts, 25 seconds each. Every prompt has many right answers. The one everybody thinks of is worth almost nothing; the one nobody thinks of takes you to the bottom.</p>
+          <p><button class="more filled" id="f-start" disabled>Loading questions</button></p>
+          <p class="cap">1,000 prompts in the bank, drawn at random. Spelling doesn't have to be perfect. Inspired by <a href="https://krillion.io/">Krillion</a>.</p>
+        </div>
+        <div id="f-play" hidden>
+          <p class="f-meta"><span id="f-count"></span><span id="f-topic"></span><span id="f-total"></span></p>
+          <h2 class="prompt" id="f-prompt" aria-live="polite"></h2>
+          <div class="air" aria-hidden="true"><i id="f-air"></i></div>
+          <form id="f-form" autocomplete="off">
+            <label class="sr" for="f-input">Your answer</label>
+            <input id="f-input" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type one answer" maxlength="60">
+            <button class="more filled" id="f-submit">Dive</button>
+          </form>
+          <div id="f-result" class="result" hidden aria-live="polite">
+            <p class="tier" id="f-tier"></p>
+            <p class="cap" id="f-read"></p>
+            <dl class="reveal"><div><dt>Everybody says</dt><dd id="f-common"></dd></div><div><dt>One in a Krillion</dt><dd id="f-krill"></dd></div></dl>
+            <p class="cap" id="f-spread"></p>
+            <p><button class="more filled" id="f-next">Next prompt</button></p>
+          </div>
+        </div>
+        <div id="f-end" hidden>
+          <h2 class="g-title" id="f-rank"></h2>
+          <p class="lede" id="f-sum"></p>
+          <ol class="recap" id="f-recap"></ol>
+          <p><button class="more filled" id="f-again">Dive again</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Austin, Texas. <a href="mailto:saatvikkesarwani@gmail.com">saatvikkesarwani@gmail.com</a></footer>
+</div>
+<script src="util.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="kit3d.js"></script>
+<script src="trivia.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

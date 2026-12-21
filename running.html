@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running · Saatvik Kesarwani</title>
+<meta name="claude:search" content="Saatvik Kesarwani's running page. A 3D animation of a runner lapping a track, with his weekly miles, latest run and marathon goal. Black page, beige text, teal accents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d0d0d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%233cc0b2%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <h1><a class="home" href="index.html">Saatvik Kesarwani</a></h1>
+  <nav aria-label="Site">
+    <a class="page" href="index.html">Home</a>
+    <a class="page" href="games.html">Games</a>
+    <a class="page here" href="running.html" aria-current="page">Running</a>
+    <a href="https://www.strava.com/athletes/119826756">Strava</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Running</h2>
+  <p class="lede" id="runNote"></p>
+  <canvas id="track" class="wide" width="1120" height="520" role="img" aria-label="A runner lapping a track, drawn in 3D"></canvas>
+  <dl class="stats four" id="runStats"></dl>
+  <p class="cap">The runner laps at the pace of my latest run, and the columns in the infield are this week's miles, Monday to Sunday.</p>
+</main>
+
+<footer>Austin, Texas. <a href="mailto:saatvikkesarwani@gmail.com">saatvikkesarwani@gmail.com</a></footer>
+</div>
+<script src="data.js"></script>
+<script src="util.js"></script>
+<script src="running.js"></script>
+</body>
+</html>

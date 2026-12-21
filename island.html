@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Island · Saatvik Kesarwani</title>
+<meta name="claude:search" content="Island, a Catan-style board game in 3D against three bots on Saatvik Kesarwani's website. Settle, trade, and reach ten points first. Black page, beige text, teal accents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d0d0d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%233cc0b2%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-game="island">
+<div class="wrap">
+<header class="top">
+  <h1><a class="home" href="index.html">Saatvik Kesarwani</a></h1>
+  <nav aria-label="Site">
+    <a class="page" href="index.html">Home</a>
+    <a class="page here" href="games.html">Games</a>
+    <a class="page" href="running.html">Running</a>
+  </nav>
+</header>
+
+<main>
+  <nav class="gamebar" aria-label="Games">
+    <a class="all" href="games.html">All games</a>
+    <a href="fathom.html">Fathom</a>
+    <a href="spikeball.html">Spikeball</a>
+    <a href="cube.html">Cube</a>
+    <a href="chess.html">Chess</a>
+    <a href="island.html" class="on" aria-current="page">Island</a>
+    <a href="pickleball.html">Pickleball</a>
+  </nav>
+  <section class="game" id="g-island">
+    <h2 class="g-title">Island</h2>
+    <p class="lede">A Catan-style game. Settle the island, trade, and reach ten points before Ada, Bo and Cy do. I wrote the three bots.</p>
+    <p class="is-status" id="is-status" aria-live="polite"></p>
+    <div class="isl">
+      <div class="is-stage">
+        <div id="is-3d" class="stage"></div>
+        <svg id="is-board" class="is-board" role="group" aria-label="The island board"></svg>
+        <p class="cap">Glowing spots are where you can build. Drag to turn the island. <button class="linkish" id="is-view">Flat board</button></p>
+      </div>
+      <div class="is-side">
+        <div id="is-players" class="is-players"></div>
+        <h3>Your cards</h3>
+        <div id="is-hand" class="is-hand"></div>
+        <div id="is-dev" class="is-hand"></div>
+        <div id="is-actions" class="is-actions"></div>
+        <div id="is-panel" class="is-panel" hidden></div>
+        <p class="cap">Road: wood, brick. Settlement: wood, brick, sheep, wheat. City: 2 wheat, 3 ore. Card: sheep, wheat, ore.</p>
+        <ol id="is-log" class="is-log" aria-label="What just happened"></ol>
+        <p><button class="btn sm" id="is-new">Start over</button></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Austin, Texas. <a href="mailto:saatvikkesarwani@gmail.com">saatvikkesarwani@gmail.com</a></footer>
+</div>
+<script src="util.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="kit3d.js"></script>
+<script src="island.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

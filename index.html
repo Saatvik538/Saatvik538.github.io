@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saatvik Kesarwani</title>
+<meta name="claude:search" content="Personal website of Saatvik Kesarwani, an engineering student at UT Austin. A short letter on a black page with beige text and teal links; dashed links open pop-ups with photos, a travel globe and favourite films. Below are projects, hackathons and work, with links to a games page and a running page.">
+<meta name="description" content="Saatvik Kesarwani. Electrical and Computer Engineering at UT Austin, Robotics Honors.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d0d0d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%233cc0b2%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <div id="string"></div>
+  <div id="rope"></div>
+  <canvas id="hopper" width="120" height="130"></canvas>
+</div>
+
+<div class="wrap">
+
+<header class="top">
+  <h1><a class="home" href="index.html">Saatvik Kesarwani</a></h1>
+  <nav aria-label="Site">
+    <a class="page" href="games.html">Games</a>
+    <a class="page" href="running.html">Running</a>
+    <a href="mailto:saatvikkesarwani@gmail.com">Email</a>
+    <a href="https://github.com/Saatvik538">GitHub</a>
+    <a href="https://www.linkedin.com/in/saatvikk/">LinkedIn</a>
+    <a href="https://devpost.com/Saatvik538">Devpost</a>
+  </nav>
+</header>
+
+<main class="letter" id="letter">
+  <p>Hey, I'm Saatvik. I'm an undergrad at the <a href="https://www.utexas.edu/">University of Texas at Austin</a> <span class="nb">(<button class="op" data-note="ut">hook 'em</button>),</span> studying Electrical and Computer Engineering in the Robotics Honors Program. I'm from Chantilly, Virginia, about 30 minutes from DC, and <button class="op" data-note="tj">graduated from TJHSST</button>.</p>
+  <p>Right now I'm interning at <a href="https://nesteye.ai/">Nesteye</a>, an agtech startup, building disease detection systems used on thousands of farms worldwide. Before that I researched cancer survival prediction at Dartmouth Hitchcock Medical Center through the <a href="https://edit-ai-program.github.io/edit-ai-internship/">EDIT AI program</a>, and built parts of an endpoint detection platform at Obscurity Labs, a cybersecurity company.</p>
+  <p>I've built a <a href="https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175742700.07240558/v1">tuberculosis screening tool</a> that listens to coughs, <a href="https://devpost.com/software/omniglasses-bi8as1">smart glasses</a> that watch behind you for collisions, flag eye strain, and connect you with the people around you, a robot arm you control in plain English, and an <a href="https://github.com/Saatvik538/gaitway">iPhone app</a> that measures how you walk using LiDAR. I'm always building something new.</p>
+  <p>When I'm free, you'll find me <a href="running.html">running and lifting</a> (marathon in 2027), playing <a href="spikeball.html">pickleball and spikeball</a>, <button class="op" data-note="travel">traveling</button>, or <button class="op" data-note="film">watching movies</button>.</p>
+  <p class="more-row"><a class="more" id="moreBtn" href="#more">More about me</a></p>
+</main>
+
+<section id="more" class="more-sec">
+  <h2>More about me</h2>
+  <div class="cols">
+
+    <div class="group projects">
+      <h3>Projects</h3>
+      <article><h4><a href="https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175742700.07240558/v1">AcousticTB</a></h4><p>Tuberculosis screening from cough audio, published on TechRxiv. <a href="https://github.com/Saatvik538/AcousticTB">Code</a></p></article>
+      <article><h4><a href="https://devpost.com/software/omniglasses-bi8as1">OmniGlasses</a></h4><p>Smart glasses for rear collision alerts and eye strain.</p></article>
+      <article><h4><a href="https://jlevy44.github.io/EDIT_AI_Virtual_Conference_25/presenter_articles/colon.html">Multimodal survival prediction</a></h4><p>Colorectal cancer survival from slide images, RNA-seq, methylation and spatial data. Built in Dartmouth's EDIT AI program.</p></article>
+      <article><h4>Language-controlled robot arm</h4><p>Plain-English commands, checked in a digital twin before the arm moves.</p></article>
+      <article><h4><a href="https://fatigue-map-gamma.vercel.app/">Vigil</a></h4><p>Fatigue alerts from wearable heart-rate, step and sleep data.</p></article>
+      <article><h4><a href="https://github.com/Saatvik538/gaitway">GaitWay</a></h4><p>Gait analysis with iPhone LiDAR.</p></article>
+      <article><h4><a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection">Respiratory Disease Detection</a></h4><p>Cough screening with an Arduino mic that tracks your mouth.</p></article>
+      <article><h4><a href="https://ai-video-editing-amber.vercel.app">Takewise</a></h4><p>An AI video editor that runs in the browser.</p></article>
+      <article><h4><a href="https://github.com/Saatvik538/CUDA-Accelerated-Transformer-Core">CUDA Transformer Core</a></h4><p>A from-scratch Transformer with a custom CUDA attention kernel.</p></article>
+      <article><h4><a href="https://github.com/AyanBhardwaj1/Walk-Free">Walk-Free</a></h4><p>Walking routes that keep you in the shade.</p></article>
+      <article><h4><a href="https://github.com/Saatvik538/AI-ChessBot">AI ChessBot</a></h4><p>A chess game in Python with a bot to play against.</p></article>
+      <article><h4><a href="https://saatvik538.github.io/Storyboardgame/">HoloScript</a></h4><p>An AI storyboard game you can play in the browser.</p></article>
+      <article><h4><a href="https://www.skadvising.org/">skadvising.org</a></h4><p>The website for my tutoring business, which I built and host.</p></article>
+    </div>
+
+    <div class="stack">
+      <div class="group">
+        <h3>Hackathons</h3>
+        <div><span class="hi">AsterHacks 2025</span>, 1st place. AcousticTB.</div>
+        <div><span class="hi">HackVortex Codestorm 5</span>, 3rd place. AcousticTB.</div>
+        <div><span class="hi">HackTX 2026</span>. OmniGlasses, invited to the Meta HQ final.</div>
+        <div><span class="hi">HackTJ 13.0</span>. GaitWay, 1st at ATConnect.</div>
+        <div><span class="hi">HackTJ 12.0</span>. Respiratory Disease Detection, Best Biomedical Hack.</div>
+        <div><span class="hi">Hack the Waveform 2026</span>. Vigil.</div>
+        <div>In progress: Codegeist 2026 and the Twilio Voice AI Hackathon.</div>
+      </div>
+      <div class="group">
+        <h3>Work and research</h3>
+        <div><span class="hi">Nesteye</span>, lead embedded software intern. 2026 to now. 1st at the UT Momentum Pitch.</div>
+        <div><span class="hi">Dartmouth Hitchcock Medical Center</span>, AI/ML research intern, then mentor. 2025 to 2026.</div>
+        <div><span class="hi">Obscurity Labs</span>, software engineering intern. 2025.</div>
+        <div><span class="hi">William &amp; Mary Data Lab</span>, research intern. 2024.</div>
+      </div>
+      <div class="group">
+        <h3>On campus</h3>
+        <div><span class="hi">Texas Aerial Robotics</span>, drone swarm for IARC Mission 10.</div>
+        <div>Autonomous Robots research stream, ML &amp; Data Science Club, IEEE UT, Texas Accelerate.</div>
+      </div>
+      <div class="group">
+        <h3>Reading</h3>
+        <div><span class="hi">Atomic Habits</span>, James Clear.</div>
+      </div>
+      <div class="group">
+        <h3>Elsewhere on this site</h3>
+        <div><a href="games.html">Games</a>: trivia, Spikeball, chess, a Catan-style island game, a cube to solve and pickleball, all against me or my bots.</div>
+        <div><a href="running.html">Running</a>: my training, drawn in 3D.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>Austin, Texas. <a href="mailto:saatvikkesarwani@gmail.com">saatvikkesarwani@gmail.com</a></footer>
+</div>
+
+<dialog id="note" aria-labelledby="noteTitle">
+  <div class="note-head">
+    <h2 id="noteTitle"></h2>
+    <a id="noteLink" href="#" hidden></a>
+  </div>
+
+  <div class="pane" data-pane="ut" data-title="Hook 'em">
+    <img src="assets/photos/ut-austin.jpg" alt="Three friends in burnt orange Texas shirts and cowboy hats at a night football game, making the hook 'em sign" loading="lazy">
+    <p class="cap">A Texas home game, September 2026.</p>
+  </div>
+
+  <div class="pane" data-pane="tj" data-title="TJHSST" data-link="https://tjhsst.fcps.edu/" data-link-text="About the school">
+    <img src="assets/photos/tjhsst-grad.jpg" alt="Saatvik in a navy graduation gown holding a cap with the TJ logo" loading="lazy">
+    <p class="cap">Graduation photos at DC</p>
+  </div>
+
+  <div class="pane" data-pane="travel" data-title="Traveling">
+    <canvas id="globe" width="840" height="620" role="img" aria-label="A globe you can drag, with a labelled pin on every place visited"></canvas>
+    <dl class="stats"><div><dt>Countries</dt><dd id="nCountries"></dd></div><div><dt>U.S. states</dt><dd id="nStates"></dd></div></dl>
+    <p class="cap">Drag the globe, or pick a place to fly to it.</p>
+    <ul class="places" id="places"></ul>
+    <div class="strip" tabindex="0" aria-label="Travel photos">
+      <figure><img src="assets/photos/madrid.jpg" alt="Saatvik in sunglasses and a leather jacket in a sunny Madrid square" loading="lazy"><figcaption>Madrid</figcaption></figure>
+      <figure><img src="assets/photos/madrid-stadium.jpg" alt="A family selfie in front of a trophy at the Real Madrid museum" loading="lazy"><figcaption>Real Madrid's stadium</figcaption></figure>
+      <figure><img src="assets/photos/bahamas.jpg" alt="Two people on a jet ski in turquoise water, a third waving beside it" loading="lazy"><figcaption>Bahamas</figcaption></figure>
+      <figure><img src="assets/photos/virgin-islands.jpg" alt="Four friends under a tree, two holding coconuts" loading="lazy"><figcaption>Virgin Islands</figcaption></figure>
+      <figure><img src="assets/photos/india.jpg" alt="Four people in formal wear on a bridge over a river, hills behind" loading="lazy"><figcaption>India</figcaption></figure>
+      <figure><img src="assets/photos/outer-banks.jpg" alt="Two friends on a beach at night" loading="lazy"><figcaption>Outer Banks</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="pane" data-pane="film" data-title="Movies" data-link="https://letterboxd.com/Saatvik_k8/" data-link-text="Letterboxd">
+    <div class="reel" id="reel" aria-hidden="true"></div>
+    <p class="cap">My four favourites.</p>
+    <ol class="films" id="films"></ol>
+  </div>
+
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<script src="data.js"></script>
+<script src="util.js"></script>
+<script src="globe-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
